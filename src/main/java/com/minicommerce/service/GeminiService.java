@@ -79,6 +79,8 @@ public class GeminiService {
         }
     }
 
+
+    // HEHE
     private String buildPrompt(AnalyticsSummaryResponse summary) {
         return String.format(
             "Kamu adalah business analyst. Berikan insight singkat (3-4 kalimat) dalam Bahasa Indonesia " +
